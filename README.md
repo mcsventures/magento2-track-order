@@ -5,7 +5,7 @@ Track Order gives your store a page where customers check an order with the orde
 This repository holds the documentation and screenshots only. The extension is a commercial product from M-Connect Media and its code is not published here.
 
 - Product page: https://www.mconnectmedia.com/track-order-magento-2.html
-- User guide blog post: link coming soon
+- User guide blog post: https://www.mconnectmedia.com/blog/magento-2-track-order-extension/
 - Package name: `mconnectsolutions/trackorder`
 - Module name: `Mconnect_Trackorder`
 - Current version: 2.3.0
