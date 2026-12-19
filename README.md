@@ -8,7 +8,7 @@ This repository holds the documentation and screenshots only. The extension is a
 - User guide blog post: https://www.mconnectmedia.com/blog/magento-2-track-order-extension/
 - Package name: `mconnectsolutions/trackorder`
 - Module name: `Mconnect_Trackorder`
-- Current version: 2.3.0
+- Current version: 2.3.1
 
 ![Order result on the Track Order page](docs/05-order-result.png)
 
@@ -83,13 +83,9 @@ The answer should be "Module is enabled".
 
 ### Upgrading from an older version
 
-Older versions had Licence Key and Serial Key fields. Version 2.3.0 has no license check, and the old values in the database are ignored. If the old version was copied into `app/code/Mconnect/Trackorder` by hand, replace that folder with the new files (zip) or remove it before you run `composer require` (Marketplace).
+Older versions had Licence Key and Serial Key fields. Version 2.3.0 and later have no license check, and the old values in the database are ignored. If the old version was copied into `app/code/Mconnect/Trackorder` by hand, replace that folder with the new files (zip) or remove it before you run `composer require` (Marketplace).
 
-If the old version had turned its own output off, the storefront page stays empty after the upgrade. Run this, then flush the cache:
-
-```
-bin/magento config:set advanced/modules_disable_output/Mconnect_Trackorder 0
-```
+If the old version had turned its own output off, version 2.3.1 turns it back on: `setup:upgrade` deletes the `advanced/modules_disable_output/Mconnect_Trackorder` row from `core_config_data`. There is no extra command to run. Flush the cache after the upgrade.
 
 ## Configuration
 
